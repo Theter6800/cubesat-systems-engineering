@@ -61,7 +61,7 @@ def make_requirements_chart(req_df: pd.DataFrame) -> go.Figure:
 def make_trade_study_chart(trade_df: pd.DataFrame) -> go.Figure:
     """Create grouped horizontal bar chart of Phase 2 trade-off weighted scores."""
     df = trade_df.copy()
-    df["label"] = df["trade_id"] + " | " + df["option_name"]
+    df["label"] = df["option_id"] + " | " + df["option_name"].str.slice(0, 38)
     fig = px.bar(
         df,
         x="weighted_score",
@@ -69,9 +69,11 @@ def make_trade_study_chart(trade_df: pd.DataFrame) -> go.Figure:
         color="selected",
         orientation="h",
         title="Phase 2 Trade-Off Studies — Weighted Scores (/10)",
-        labels={"weighted_score": "Weighted Score (/10)", "label": "Trade & Candidate", "selected": "Selected"},
+        labels={"weighted_score": "Weighted Score (/10)", "label": "", "selected": "Selected"},
         color_discrete_map={True: "#1f77b4", False: "#b0bec5"},
+        text="weighted_score",
     )
+    fig.update_traces(texttemplate="%{text:.2f}", textposition="inside")
     fig.update_layout(yaxis={"categoryorder": "total ascending"}, xaxis_range=[0, 10.5], height=480)
     return fig
 
@@ -107,8 +109,19 @@ def make_cad_stack_diagram(cad_ver: Dict[str, Any], cg_z_mm: float) -> go.Figure
                 textposition="inside",
             )
         )
-    fig.add_hline(y=170.25, line_dash="dot", annotation_text="Geometric Center (170.25 mm)")
-    fig.add_hline(y=cg_z_mm, line_dash="dash", line_color="red", annotation_text=f"CG Z ({cg_z_mm:.2f} mm)")
+    fig.add_hline(
+        y=170.25,
+        line_dash="dot",
+        annotation_text="Geometric Center (170.25 mm)",
+        annotation_position="top left",
+    )
+    fig.add_hline(
+        y=cg_z_mm,
+        line_dash="dash",
+        line_color="red",
+        annotation_text=f"CG Z ({cg_z_mm:.2f} mm)",
+        annotation_position="bottom right",
+    )
     fig.update_layout(
         title="FreeCAD 3U Z-Axis Packaging Layout (Nadir Z=0 to Zenith Z=340.5 mm)",
         yaxis_title="Z Position Along Deployer Rail (mm)",
@@ -193,16 +206,29 @@ def render_dashboard() -> None:
     c4.metric("S-Band Margin", f"+{bsum['rf_data']['sband_margin_db']} dB", f"{bsum['rf_data']['downlink_utilization_pct']}% Cap Used")
     c5.metric("FOV Intrusion", f"{cad_ver['nadir_fov_cone_intersection_mm3']} mm³", "30° Nadir Cone Clear")
 
-    tab1, tab2, tab3, tab4 = st.tabs(
-        [
-            "1. Requirements & RTM",
-            "2. Architecture & Trade Studies",
-            "3. CAD Packaging & Budgets",
-            "4. Risk, FMEA & AIV Plan",
-        ]
+    tab_names = [
+        "1. Requirements & RTM",
+        "2. Architecture & Trade Studies",
+        "3. CAD Packaging & Budgets",
+        "4. Risk, FMEA & AIV Plan",
+    ]
+    tab_keys = {
+        "requirements": 0,
+        "architecture": 1,
+        "budgets": 2,
+        "risks": 3,
+    }
+    qp_tab = st.query_params.get("tab", "requirements")
+    default_idx = tab_keys.get(str(qp_tab).lower(), 0)
+    active_tab = st.radio(
+        "Dashboard Section",
+        tab_names,
+        index=default_idx,
+        horizontal=True,
+        label_visibility="collapsed",
     )
 
-    with tab1:
+    if active_tab == tab_names[0]:
         st.plotly_chart(make_requirements_chart(req_df), use_container_width=True)
         col_a, col_b = st.columns(2)
         sub_opts = ["All"] + sorted(req_df["owner_subsystem"].unique().tolist())
@@ -217,11 +243,11 @@ def render_dashboard() -> None:
             filtered = filtered[filtered["verification_method"] == sel_ver]
         st.dataframe(filtered, use_container_width=True, hide_index=True)
 
-    with tab2:
+    elif active_tab == tab_names[1]:
         st.plotly_chart(make_trade_study_chart(data["trade_scores"]), use_container_width=True)
         st.dataframe(data["trade_scores"], use_container_width=True, hide_index=True)
 
-    with tab3:
+    elif active_tab == tab_names[2]:
         col1, col2 = st.columns(2)
         col1.plotly_chart(make_mass_breakdown_chart(data["mass_budget"]), use_container_width=True)
         col2.plotly_chart(
@@ -234,7 +260,7 @@ def render_dashboard() -> None:
         col4.dataframe(data["power_budget"], use_container_width=True, hide_index=True)
         col4.dataframe(data["rf_budget"], use_container_width=True, hide_index=True)
 
-    with tab4:
+    else:
         col_r1, col_r2 = st.columns(2)
         col_r1.plotly_chart(make_risk_comparison_chart(data["risks"]), use_container_width=True)
         col_r2.plotly_chart(make_fmea_rpn_chart(data["fmea"]), use_container_width=True)

@@ -1,8 +1,9 @@
 # Parametric FreeCAD 3U Assembly — ATMOS-3U
 
-**CAD Generator Script:** [build_atmos3u_cad.py](build_atmos3u_cad.py)  
-**Native FreeCAD File:** [atmos3u_3u_assembly.FCStd](atmos3u_3u_assembly.FCStd)  
-**Neutral STEP Export:** [atmos3u_3u_assembly.step](atmos3u_3u_assembly.step)  
+**CAD Generator Scripts:** [build_atmos3u_cad.py](build_atmos3u_cad.py) | [export_exploded_and_meshes.py](export_exploded_and_meshes.py) | [render_cad_views.py](render_cad_views.py)  
+**Native FreeCAD Files:** [atmos3u_3u_assembly.FCStd](atmos3u_3u_assembly.FCStd) | [atmos3u_exploded_assembly.FCStd](atmos3u_exploded_assembly.FCStd)  
+**Neutral STEP Exports:** [atmos3u_3u_assembly.step](atmos3u_3u_assembly.step) | [atmos3u_exploded_assembly.step](atmos3u_exploded_assembly.step)  
+**Rendered Views:** [cad_assembled_view.png](../assets/cad_assembled_view.png) | [cad_exploded_view.png](../assets/cad_exploded_view.png)  
 **Geometric Verification JSON:** [cad_geometry_verification.json](cad_geometry_verification.json)  
 
 ---
