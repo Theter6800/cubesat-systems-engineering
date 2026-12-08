@@ -1,0 +1,98 @@
+{
+  "mission": {
+    "code_name": "ATMOS-3U",
+    "full_name": "Atmospheric & Thermal Monitoring Orbital System — 3U",
+    "classification": "Conceptual Educational 3U CubeSat Technology Demonstration",
+    "flight_qualification_status": "Non-flight conceptual study",
+    "propulsion_included": false,
+    "nominal_lifetime_years": {
+      "value": 1.0,
+      "classification": "Assumed conceptual design target"
+    }
+  },
+  "orbit_assumptions": {
+    "regime": "Low Earth Orbit (Sun-Synchronous Orbit)",
+    "altitude_km": {
+      "value": 500.0,
+      "classification": "Assumed conceptual baseline"
+    },
+    "inclination_deg": {
+      "value": 97.4,
+      "classification": "Assumed conceptual baseline (nominal 500 km SSO)"
+    },
+    "orbital_period_min": {
+      "value": 94.6,
+      "classification": "Calculated conceptual estimate (circular 500 km)"
+    },
+    "max_eclipse_fraction": {
+      "value": 0.38,
+      "classification": "Assumed worst-case conceptual design bound"
+    }
+  },
+  "physical_constraints": {
+    "form_factor": "3U CubeSat",
+    "envelope_x_mm": {
+      "value": 100.0,
+      "reference": "Cal Poly CDS Rev. 14.1"
+    },
+    "envelope_y_mm": {
+      "value": 100.0,
+      "reference": "Cal Poly CDS Rev. 14.1"
+    },
+    "envelope_z_mm": {
+      "value": 340.5,
+      "tolerance_mm": 0.3,
+      "reference": "Cal Poly CDS Rev. 14.1"
+    },
+    "max_protrusion_normal_mm": {
+      "value": 6.5,
+      "reference": "Cal Poly CDS Rev. 14.1"
+    },
+    "cds_max_mass_kg": {
+      "value": 6.0,
+      "reference": "Cal Poly CDS Rev. 14.1"
+    },
+    "target_total_mass_kg": {
+      "value": 4.0,
+      "classification": "Assumed conservative conceptual design target (compatible with legacy 4.0 kg and CDS Rev. 14.1 6.0 kg deployers)"
+    }
+  },
+  "payload_concept": {
+    "name": "Nadir Multi-Spectral Thermal Radiometer & Space Environment Sensor Suite (NMTR-SES)",
+    "type": "Non-propulsive optical/thermal remote sensing and environmental telemetry",
+    "allocated_volume_u": {
+      "value": 1.0,
+      "classification": "Assumed conceptual allocation"
+    },
+    "allocated_mass_kg": {
+      "value": 0.8,
+      "classification": "Assumed conceptual allocation"
+    },
+    "nominal_average_power_w": {
+      "value": 3.0,
+      "classification": "Assumed conceptual allocation"
+    }
+  },
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "title": "LEO Bus Technology Demonstration",
+      "summary": "Demonstrate stable non-propulsive 3U CubeSat bus operations in LEO over a 1-year conceptual baseline."
+    },
+    {
+      "id": "OBJ-2",
+      "title": "Nadir Thermal & Space Environment Sensing",
+      "summary": "Acquire calibrated nadir radiometric and onboard thermal/radiation environment telemetry."
+    },
+    {
+      "id": "OBJ-3",
+      "title": "Resource-Bounded Subsystem Integration",
+      "summary": "Integrate all bus and payload hardware within 3U deployer physical, power, thermal, and RF link limits."
+    },
+    {
+      "id": "OBJ-4",
+      "title": "Traceable Systems Engineering & Verification Readiness",
+      "summary": "Maintain end-to-end traceability from mission objectives to verifiable requirements and Phase 2+ validation artifacts."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "mass_cg_moi": {
+    "total_mass_kg": 3.73,
+    "mass_with_5pct_margin_kg": 3.917,
+    "mass_with_10pct_margin_kg": 4.103,
+    "target_mass_sys_002_kg": 4.0,
+    "cds_max_mass_kg": 6.0,
+    "unallocated_margin_to_4kg_kg": 0.27,
+    "cg_mm": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 170.32
+    },
+    "cg_offset_from_geometric_center_mm": {
+      "dx": 0.0,
+      "dy": 0.0,
+      "dz": 0.07
+    },
+    "meets_str_002_cg_bounds": true,
+    "moi_kg_m2": {
+      "Ixx": 0.03573,
+      "Iyy": 0.03591,
+      "Izz": 0.00511
+    }
+  },
+  "power_energy": {
+    "oap_generation_w": 11.19,
+    "oap_nominal_load_with_pass_w": 6.18,
+    "oap_generation_margin_pct": 81.0,
+    "meets_eps_001_15pct_margin": true,
+    "battery_capacity_wh": 45.0,
+    "nominal_eclipse_energy_wh": 3.48,
+    "nominal_dod_pct": 7.7,
+    "meets_eps_002_nominal_dod_30pct": true,
+    "peak_eclipse_pass_dod_pct": 9.7,
+    "meets_eps_002_peak_dod_50pct": true
+  },
+  "thermal": {
+    "all_nodes_within_limits": true,
+    "bus_cold_c": -14.6,
+    "bus_hot_c": 42.1,
+    "battery_cold_heated_c": 3.4,
+    "battery_hot_c": 37.7,
+    "cold_case_heater_duty_pct": 83.4,
+    "detector_max_drift_c_per_min": 0.44,
+    "meets_thm_003_1c_per_min": true,
+    "bus_nominal_midpoint_c": 13.7,
+    "emissivity_eff": 0.7
+  },
+  "rf_data": {
+    "uhf_margin_db": 12.45,
+    "sband_margin_db": 8.01,
+    "sband_daily_capacity_mb": 150.0,
+    "daily_generated_data_mb": 30.0,
+    "downlink_utilization_pct": 20.0,
+    "seven_day_storage_mb": 210.0,
+    "nvm_capacity_mb": 4096.0,
+    "seven_day_buffer_fill_pct": 5.13,
+    "meets_com_001_002_and_obc_002": true
+  }
+}

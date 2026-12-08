@@ -1,0 +1,11 @@
+subsystem,Structure,EPS,Thermal,ADCS,OBC,Communication,Payload,Integration,Deployer_LV,Ground_Segment
+Structure,SELF,M+T,M+T,M+T,M+T,M+T,M+T+O,M,M,-
+EPS,M+E,SELF,T+D,E+D,E+D,E+D,E+D,E+D,M+E,-
+Thermal,T,T,SELF,T,T,T,T,T,-,-
+ADCS,M,E,T,SELF,D,D,D(pointing),M,-,-
+OBC,M,E+D,T+D,D,SELF,D,D,D+E,-,D(RF via COM)
+Communication,M,E,T,D,D,SELF,D(relay),M,-,RF
+Payload,M+O,E,T,D(attitude),D,D(relay),SELF,M+E,-,-
+Integration,M,E+D,T,M,E+D,M,M+E,SELF,M+E,E(GSE)
+Deployer_LV,M,E(inhibits),-,-,-,-,-,M+E,SELF,-
+Ground_Segment,-,-,-,-,D(cmd/tlm),RF,-,-,E(GSE),SELF

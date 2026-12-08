@@ -1,0 +1,13 @@
+trade_id,trade_title,rank,selected,option_id,option_name,weighted_score,rationale
+TRD-EPS-01,EPS Solar Array Architecture,1,True,EPS-OPT-B,Body + Dual 3U Hinged Deployable Wings,8.1,Closes EPS-001 with >100% conceptual OAP cushion (~11.2 W) while clearing nadir 30 deg FOV.
+TRD-EPS-01,EPS Solar Array Architecture,2,False,EPS-OPT-A,Body-Mounted 3U Fixed Only,6.775,"Simple and no hinges, but fails EPS-001 >=15% OAP margin (~3.4 W vs 5.5 W load)."
+TRD-EPS-01,EPS Solar Array Architecture,3,False,EPS-OPT-C,4-Wing Gimballed Deployables,6.275,Excessive deployment/gimbal risk and potential optical FOV interference for 3U scope.
+TRD-ADCS-01,ADCS Sensor and Actuator Suite,1,True,ADCS-OPT-B,3-Axis Reaction Wheels + Magnetorquers + Sun/Mag/IMU/Nadir,8.15,Meets +/-2.0 deg nadir pointing and +/-0.5 deg sunlit knowledge within 0.48 kg / 0.45 U.
+TRD-ADCS-01,ADCS Sensor and Actuator Suite,2,False,ADCS-OPT-C,3-Axis RW/MTQ + Miniature Star Tracker,7.225,Over-specified accuracy with star-tracker baffle volume and stray-light constraints.
+TRD-ADCS-01,ADCS Sensor and Actuator Suite,3,False,ADCS-OPT-A,Magnetorquers + Sun/Mag Sensors Only,6.95,Cannot reliably achieve +/-2.0 deg 3-axis nadir pointing (ADCS-002).
+TRD-COM-01,Communications and Downlink Architecture,1,True,COM-OPT-B,Dual-Band UHF TT&C (9.6 kbps) + S-Band Downlink (1.0 Mbps),8.5,Combines omnidirectional UHF recovery with ~150 MB/day S-band downlink at >6 dB margin.
+TRD-COM-01,Communications and Downlink Architecture,2,False,COM-OPT-C,UHF TT&C + X-Band High-Rate Downlink,7.025,"Excessive DC power, thermal load, and narrow-beam pointing penalty for 3U baseline."
+TRD-COM-01,Communications and Downlink Architecture,3,False,COM-OPT-A,UHF-Only (9.6 kbps TT&C + Payload),6.7,Only ~1.4 MB/day capacity at 9.6 kbps over 20 min contact; bottlenecks radiometer data.
+TRD-STR-01,Primary Structure and Thermal Control Concept,1,True,STR-OPT-A,Modular Al 7075 Frame + Passive Thermal + Battery Survival Heater,8.7,"Supports modular stack assembly, GSE port access (INT-002), >=90 Hz stiffness, and 0 degC battery floor."
+TRD-STR-01,Primary Structure and Thermal Control Concept,2,False,STR-OPT-C,CFRP Composite Frame + Active Heat Pipes/Louvers,6.875,Unjustified mechanical/thermal complexity and outgassing qualification burden for 3U demo.
+TRD-STR-01,Primary Structure and Thermal Control Concept,3,False,STR-OPT-B,Monocoque Chassis + Pure Passive Thermal (No Heater),6.45,Tight internal access during integration and high cold-case risk for THM-002 Li-ion charging.

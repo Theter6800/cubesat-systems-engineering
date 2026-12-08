@@ -1,0 +1,6 @@
+mode,eps_thermal_w,obc_w,adcs_w,com_w,payload_w,integration_w,orbit_duty_pct,total_load_w
+LEOP_Detumble,0.4,0.9,2.4,0.35,0.0,0.05,100.0,4.1
+Nominal_Sunlit_Science,0.4,0.9,1.6,0.35,2.65,0.05,62.0,5.95
+Nominal_Eclipse_Science_Heater,1.15,0.9,1.6,0.25,1.4,0.05,38.0,5.35
+Nominal_Ground_Pass_Peak,0.4,1.1,1.8,6.5,0.45,0.05,10.0,10.3
+Safe_Mode,1.15,0.7,0.8,0.35,0.0,0.05,100.0,3.05

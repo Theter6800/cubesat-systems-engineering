@@ -1,0 +1,14 @@
+component_id,subsystem,component_name,mass_kg,volume_u,cg_x_mm,cg_y_mm,cg_z_mm,dim_x_mm,dim_y_mm,dim_z_mm,ixx_kg_m2,iyy_kg_m2,izz_kg_m2
+CMP-STR-01,Structure,3U Modular Al 7075-T6 Skeleton Frame and Hard-Anodized Rails,0.78,0.35,0.0,0.0,170.25,100.0,100.0,340.5,0.008186,0.008186,0.0013
+CMP-STR-02,Structure,Locking Fasteners Standoffs and Switch/RBF Mounts,0.14,0.05,0.0,0.0,170.25,92.0,92.0,320.0,0.001293,0.001293,0.000197
+CMP-EPS-01,EPS,EPS Power Conditioning and Distribution Board (PC104 Class),0.13,0.12,0.0,0.0,217.0,86.0,86.0,20.0,0.000368,0.000368,0.00016
+CMP-EPS-02,EPS,Secondary Li-Ion Battery Pack (~45 Wh Class) with Thermal Sensor/Heater,0.36,0.25,0.0,0.0,241.0,86.0,86.0,30.0,0.002047,0.002047,0.000444
+CMP-EPS-03,EPS,Body-Mounted + Dual 3U Hinged Deployable Solar Array Wings (GaAs Class),0.42,0.15,0.0,0.0,170.0,109.0,82.0,310.0,0.003599,0.003779,0.000651
+CMP-THM-01,Thermal,Passive MLI Coatings Thermal Straps and RTD Sensors,0.1,0.05,0.0,0.0,170.25,92.0,92.0,300.0,0.000821,0.000821,0.000141
+CMP-OBC-01,OBC,Onboard Computer and 4+ GB Non-Volatile Storage Module,0.11,0.1,0.0,0.0,188.0,86.0,86.0,22.0,0.000107,0.000107,0.000136
+CMP-ADCS-01,ADCS,3-Axis Reaction Wheel Magnetorquer and Sun/Mag/IMU/Nadir Suite,0.48,0.45,0.0,0.0,142.0,86.0,86.0,58.0,0.000815,0.000815,0.000592
+CMP-COM-01,Communication,UHF TT&C Transceiver and Deployable Dipole/Turnstile Antenna,0.16,0.12,0.0,0.0,276.0,86.0,86.0,24.0,0.001893,0.001893,0.000197
+CMP-COM-02,Communication,S-Band Payload Downlink Transmitter and Patch Antenna,0.14,0.1,0.0,0.0,298.0,86.0,86.0,20.0,0.002373,0.002373,0.000173
+CMP-PAY-01,Payload,NMTR-SES Nadir Multi-Spectral Thermal Radiometer Module,0.55,0.65,0.0,0.0,47.0,86.0,86.0,72.0,0.008941,0.008941,0.000678
+CMP-PAY-02,Payload,NMTR-SES Thermal/Radiation Environment Sensor and Interface Board,0.18,0.2,0.0,0.0,95.0,86.0,86.0,20.0,0.001138,0.001138,0.000222
+CMP-INT-01,Integration,Internal PC104/Harness Stack Interconnect and External GSE Port,0.18,0.15,0.0,0.0,320.0,86.0,86.0,14.0,0.004147,0.004147,0.000222

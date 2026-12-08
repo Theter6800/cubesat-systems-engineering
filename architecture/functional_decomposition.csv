@@ -1,0 +1,29 @@
+function_id,parent_function_id,level,function_name,description,operational_modes,allocated_subsystem,linked_requirements
+F-0,NONE,0,Execute ATMOS-3U Non-Propulsive LEO Mission,"Top-level spacecraft system function spanning launch survival through end-of-life passivation.",All Modes,System,MIS-001; MIS-002; MIS-003; MIS-004
+F-1,F-0,1,Contain Protect and Separate Spacecraft,"Provide structural integrity deployer compatibility inhibits and ground access.",Launch/Stowed; LEOP/Detumble; Commissioning; Nominal; Safe; EOL,Structure,SYS-001; SYS-002; SYS-004
+F-1.1,F-1,2,Provide 3U Mechanical Containment and Rail Guidance,"Maintain 100x100x340.5 mm envelope and smooth low-friction deployer rail guidance.",Launch/Stowed; LEOP/Detumble,Structure,SYS-001; STR-001; INT-001
+F-1.2,F-1,2,Survive Launch Structural Loads,"Maintain >= 90 Hz stowed fundamental mode and positive yield/ultimate margins of safety.",Launch/Stowed,Structure,STR-002; STR-003; STR-004
+F-1.3,F-1,2,Enforce Deployment Inhibits and Hold-Off Timers,"Keep active power off inside deployer and enforce 30 min deployable and 45 min RF hold-off.",Launch/Stowed; LEOP/Detumble,EPS,EPS-004; COM-003
+F-1.4,F-1,2,Provide External GSE Umbilical Access,"Allow battery charging and telemetry checkout without structural disassembly.",Launch/Stowed,Integration,INT-002; INT-003
+F-2,F-0,1,Generate Store and Distribute Electrical Power,"Provide net-positive orbital power energy storage and regulated power buses.",LEOP/Detumble; Commissioning; Nominal; Safe,EPS,EPS-001; EPS-002; EPS-003
+F-2.1,F-2,2,Convert Solar Irradiance to Electrical Power,"Harvest orbital solar energy via body and deployable solar cells with >= 15% OAP margin.",LEOP/Detumble; Commissioning; Nominal; Safe,EPS,EPS-001
+F-2.2,F-2,2,Store Electrical Energy for Eclipse and Peak Loads,"Buffer energy in Li-ion cells while limiting DoD <= 30% nominal and <= 50% peak.",LEOP/Detumble; Commissioning; Nominal; Safe,EPS,EPS-002
+F-2.3,F-2,2,Regulate and Protect Power Bus Rails,"Deliver 3.3 V and 5.0 V regulated rails with over-current protection and load shedding.",LEOP/Detumble; Commissioning; Nominal; Safe,EPS,EPS-003; SYS-003
+F-3,F-0,1,Regulate Spacecraft and Payload Temperatures,"Maintain all subsystems and batteries within allowable orbital thermal bounds.",Launch/Stowed; LEOP/Detumble; Commissioning; Nominal; Safe,Thermal,THM-001; THM-002; THM-003
+F-3.1,F-3,2,Manage Passive Orbital Heat Rejection and Isolation,"Keep avionics within -20 degC to +60 degC via coatings MLI and conductive paths.",LEOP/Detumble; Commissioning; Nominal; Safe,Thermal,THM-001
+F-3.2,F-3,2,Maintain Battery Thermal Survival Range,"Keep Li-ion cells within 0 to +45 degC charge and -10 to +50 degC discharge limits.",LEOP/Detumble; Commissioning; Nominal; Safe,Thermal,THM-002
+F-3.3,F-3,2,Stabilize Payload Optical Detector Thermal State,"Limit detector thermal drift <= 1.0 degC/min and +/- 5.0 degC during acquisition.",Nominal,Thermal,THM-003
+F-4,F-0,1,Determine and Control Spacecraft Attitude,"Detumble post-ejection determine attitude and point nadir or sun-safe.",LEOP/Detumble; Commissioning; Nominal; Safe,ADCS,ADCS-001; ADCS-002; ADCS-003; ADCS-004
+F-4.1,F-4,2,Detumble Spacecraft Post-Deployment,"Reduce angular rates from <= 15 deg/s to <= 0.5 deg/s within 24 hours via B-dot control.",LEOP/Detumble,ADCS,ADCS-001
+F-4.2,F-4,2,Estimate 3-Axis Attitude Knowledge,"Fuse magnetometer sun sensor and IMU data to +/- 0.5 deg sunlit knowledge.",Commissioning; Nominal,ADCS,ADCS-004
+F-4.3,F-4,2,Execute 3-Axis Nadir Pointing and Sun-Safe Modes,"Point nadir within +/- 2.0 deg for payload passes or hold sun-safe power-positive orientation.",Nominal; Safe,ADCS,ADCS-002; ADCS-003
+F-5,F-0,1,Manage Spacecraft Modes Data and RF Links,"Execute onboard autonomy FDIR data logging and UHF/S-band communications.",LEOP/Detumble; Commissioning; Nominal; Safe; EOL,OBC,OBC-001; OBC-002; OBC-003; COM-001; COM-002
+F-5.1,F-5,2,Execute Mode Transitions and Watchdog FDIR,"Manage six operational modes and recover from processor faults within <= 60 s.",LEOP/Detumble; Commissioning; Nominal; Safe; EOL,OBC,SYS-003; OBC-001
+F-5.2,F-5,2,Time-Tag and Buffer Telemetry and Science Data,"Provide >= 4.0 GB non-volatile storage and <= 100 ms relative timestamp synchronization.",Commissioning; Nominal; Safe,OBC,OBC-002; OBC-003
+F-5.3,F-5,2,Operate UHF TT&C Uplink Beacon and Backup Downlink,"Maintain 9.6 kbps TT&C and safe-mode beacon with >= 6.0 dB margin at 10 deg elevation.",LEOP/Detumble; Commissioning; Nominal; Safe; EOL,Communication,COM-001; COM-003
+F-5.4,F-5,2,Transmit High-Rate S-Band Payload Downlink,"Downlink daily payload and telemetry volume at >= 1.0 Mbps with >= 6.0 dB margin.",Nominal,Communication,COM-002; COM-003
+F-6,F-0,1,Acquire Nadir Thermal and Environmental Telemetry,"Operate NMTR-SES non-propulsive sensing suite with unobstructed nadir FOV.",Commissioning; Nominal,Payload,PAY-001; PAY-002; PAY-003
+F-6.1,F-6,2,Capture Nadir Multi-Spectral Radiometer Frames,"Acquire calibrated brightness-temperature frames over sunlit and eclipse targets.",Commissioning; Nominal,Payload,PAY-001; MIS-002
+F-6.2,F-6,2,Sample Onboard Thermal and Radiation Environment,"Measure internal thermal gradients and space radiation environment telemetry synchronously.",Nominal,Payload,PAY-001; MIS-002
+F-6.3,F-6,2,Preserve Unobstructed Nadir Optical Field of View,"Ensure >= 30 deg full-cone nadir optical clearance free of deployed or structural obstruction.",Nominal,Payload,PAY-003; INT-001
+F-7,F-0,1,Assure System Integration and Verification Readiness,"Maintain ICD governance requirement traceability and AIV readiness.",All Modes,Verification,INT-003; VER-001; VER-002; VER-003

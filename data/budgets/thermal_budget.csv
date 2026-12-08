@@ -1,0 +1,4 @@
+thermal_node,cold_case_c,hot_case_c,allowable_min_c,allowable_max_c,governing_req,margin_cold_c,margin_hot_c,within_limits
+Bus_Avionics_Envelope,-14.6,42.1,-20.0,60.0,THM-001,5.4,17.9,True
+LiIon_Battery_Pack_Heated,3.4,37.7,0.0,45.0,THM-002,3.4,7.3,True
+Payload_Radiometer_Detector,-13.1,44.6,-20.0,55.0,THM-001; THM-003,6.9,10.4,True

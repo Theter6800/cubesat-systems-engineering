@@ -1,0 +1,92 @@
+{
+  "freecad_version": "1.1.1",
+  "fcstd_file": "/Users/anirudh/cubesat-systems-engineering/cad/atmos3u_3u_assembly.FCStd",
+  "step_file": "/Users/anirudh/cubesat-systems-engineering/cad/atmos3u_3u_assembly.step",
+  "rails_envelope_mm": {
+    "x_span": 100.0,
+    "y_span": 100.0,
+    "z_span": 340.5,
+    "cds_compliant_100x100x340_5": true
+  },
+  "stowed_max_protrusion_mm": 4.5,
+  "protrusion_within_6_5mm_cds": true,
+  "min_internal_clearance_to_deployer_wall_mm": 7.0,
+  "clearance_meets_int_001_2mm": true,
+  "min_interbay_z_gap_mm": 4.0,
+  "nadir_fov_cone_intersection_mm3": 0.0,
+  "nadir_fov_unobstructed_pay_003": true,
+  "bays": [
+    {
+      "bay_name": "Bay1_Payload_NMTR_SES",
+      "components": "CMP-PAY-01; CMP-PAY-02",
+      "z_min_mm": 11.0,
+      "z_max_mm": 107.0,
+      "z_center_mm": 59.0,
+      "footprint_xy_mm": [
+        86.0,
+        86.0
+      ],
+      "min_clearance_to_deployer_wall_mm": 7.0
+    },
+    {
+      "bay_name": "Bay2_ADCS_Suite",
+      "components": "CMP-ADCS-01",
+      "z_min_mm": 113.0,
+      "z_max_mm": 171.0,
+      "z_center_mm": 142.0,
+      "footprint_xy_mm": [
+        86.0,
+        86.0
+      ],
+      "min_clearance_to_deployer_wall_mm": 7.0
+    },
+    {
+      "bay_name": "Bay3_OBC_MassMemory",
+      "components": "CMP-OBC-01",
+      "z_min_mm": 177.0,
+      "z_max_mm": 199.0,
+      "z_center_mm": 188.0,
+      "footprint_xy_mm": [
+        86.0,
+        86.0
+      ],
+      "min_clearance_to_deployer_wall_mm": 7.0
+    },
+    {
+      "bay_name": "Bay4_EPS_BatteryPack",
+      "components": "CMP-EPS-01; CMP-EPS-02",
+      "z_min_mm": 205.0,
+      "z_max_mm": 257.0,
+      "z_center_mm": 231.0,
+      "footprint_xy_mm": [
+        86.0,
+        86.0
+      ],
+      "min_clearance_to_deployer_wall_mm": 7.0
+    },
+    {
+      "bay_name": "Bay5_COM_UHF_SBand",
+      "components": "CMP-COM-01; CMP-COM-02",
+      "z_min_mm": 263.0,
+      "z_max_mm": 309.0,
+      "z_center_mm": 286.0,
+      "footprint_xy_mm": [
+        86.0,
+        86.0
+      ],
+      "min_clearance_to_deployer_wall_mm": 7.0
+    },
+    {
+      "bay_name": "Bay6_GSE_Harness_Interface",
+      "components": "CMP-INT-01",
+      "z_min_mm": 313.0,
+      "z_max_mm": 327.0,
+      "z_center_mm": 320.0,
+      "footprint_xy_mm": [
+        86.0,
+        86.0
+      ],
+      "min_clearance_to_deployer_wall_mm": 7.0
+    }
+  ]
+}
